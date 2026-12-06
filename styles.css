@@ -1,0 +1,8 @@
+.sheet-colours {
+    outline: 4px solid var(--sheet-colour);
+    outline-offset: -2px;
+}
+
+.sheet-colours .window-header {
+    background: color-mix(in srgb, var(--sheet-colour) 45%, transparent);
+}

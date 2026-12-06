@@ -1,0 +1,16 @@
+{
+    "id": "sheet-colours",
+    "title": "Sheet Colours",
+    "description": "Tints an unlinked token's character sheet in its token ring colour, so a block of the same creature can be told apart on the sheet as well as the map.",
+    "version": "0.0.0",
+    "authors": [{ "name": "Ross Kelso" }],
+    "url": "https://github.com/RossRKK/foundry-sheet-colours",
+    "manifest": "https://github.com/RossRKK/foundry-sheet-colours/releases/latest/download/module.json",
+    "bugs": "https://github.com/RossRKK/foundry-sheet-colours/issues",
+    "compatibility": {
+        "minimum": "14",
+        "verified": "14.364"
+    },
+    "esmodules": ["scripts/main.js"],
+    "styles": ["styles.css"]
+}
