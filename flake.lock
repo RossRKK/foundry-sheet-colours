@@ -1,0 +1,70 @@
+{
+  "nodes": {
+    "foundryvtt": {
+      "inputs": {
+        "nixpkgs": [
+          "sliding-scale",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794172055,
+        "narHash": "sha256-B3jjBr6nPjyiiQpVjQN0opU9XH8HMEG39obNFlsuFG0=",
+        "owner": "reckenrode",
+        "repo": "nix-foundryvtt",
+        "rev": "f20f57bb17e9b98e54cffa1f63f1dacc018d5eda",
+        "type": "github"
+      },
+      "original": {
+        "owner": "reckenrode",
+        "repo": "nix-foundryvtt",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796369363,
+        "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "sliding-scale": "sliding-scale"
+      }
+    },
+    "sliding-scale": {
+      "inputs": {
+        "foundryvtt": "foundryvtt",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795730327,
+        "narHash": "sha256-8f6JNdsu7YOaNBQlkEsDs2Rlqk9WpXQlsrntwwAnC4A=",
+        "owner": "RossRKK",
+        "repo": "sliding-scale",
+        "rev": "1d594a632ff54e00a2e2cdcbe752ef6ff9957b6c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RossRKK",
+        "repo": "sliding-scale",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

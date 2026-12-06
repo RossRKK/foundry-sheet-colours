@@ -6,4 +6,6 @@ gives each creature in a block its own ring colour and marks the token with
 `flags.world.assignedColour`. Only marked tokens are tinted, so linked PCs and NPCs keep
 their normal sheets.
 
-Tests: `npm test`.
+Tests: `npm test`. Releases: push a `vX.Y.Z` tag; the workflow packages `module/` and
+publishes the manifest Foundry installs from:
+https://github.com/RossRKK/foundry-sheet-colours/releases/latest/download/module.json

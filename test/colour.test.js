@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { sheetColour } from "../scripts/colour.js";
+import { sheetColour } from "../module/scripts/colour.js";
 
 const token = (flags, css = "#ff0000") => ({ flags, ring: { colors: { ring: { css } } } });
 
